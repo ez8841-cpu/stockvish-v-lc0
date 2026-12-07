@@ -1,0 +1,51 @@
+Evaluation accuracy overall
+  Stockfish: 0.9941
+  Leela:     0.9989
+
+sf confusion matrix (rows = truth, columns = engine's prediction)
+sf_pred   draw  loss   win
+tb_class                  
+draw      4885    40    63
+loss        11  8922     0
+win         16     0  8063
+
+lc0 confusion matrix (rows = truth, columns = engine's prediction)
+lc0_pred  draw  loss   win
+tb_class                  
+draw      4983     3     2
+loss         9  8924     0
+win         10     0  8069
+
+Accuracy by true result
+          sf_eval_ok  lc0_eval_ok
+tb_class                         
+draw          0.9794       0.9990
+loss          0.9988       0.9990
+win           0.9980       0.9988
+
+Configs where the engines differ most (top and bottom 10)
+config  sf_acc  lc0_acc   diff
+KBBvKP   0.785    1.000 -0.215
+KBBvKN   0.865    0.970 -0.105
+KBBvKR   0.940    1.000 -0.060
+KBBPvK   0.955    1.000 -0.045
+KBBBvK   0.965    1.000 -0.035
+KNNvKP   0.955    0.990 -0.035
+KBBvKQ   0.955    0.985 -0.030
+KRBBvK   0.990    1.000 -0.010
+KBPvKP   0.990    1.000 -0.010
+KBNvKN   0.980    0.990 -0.010
+...
+config  sf_acc  lc0_acc  diff
+KPPvKP   1.000    1.000 0.000
+KQBvKP   1.000    1.000 0.000
+KBPvKN   0.995    0.990 0.005
+KRPvKN   1.000    0.995 0.005
+KRPvKQ   1.000    0.995 0.005
+KBNvKQ   1.000    0.995 0.005
+KQRvKQ   1.000    0.995 0.005
+KNPvKR   1.000    0.995 0.005
+KQPvKQ   1.000    0.995 0.005
+KQNvKQ   1.000    0.990 0.010
+
+Saved config_eval_acc.csv and scored_eval.csv

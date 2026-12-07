@@ -1,6 +1,6 @@
 import pandas as pd
 
-df = pd.read_csv("results/full_s1_sf1.0s_lc0n800 copy200.csv")
+df = pd.read_csv("data/full_s1_sf1.0s_lc0n800.csv")
 
 # ---- sanity checks on the data itself ----
 print("Rows:", len(df))

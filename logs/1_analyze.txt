@@ -1,0 +1,19 @@
+Rows: 22000
+Configs: 110
+Rows per config: min 200 max 200
+Duplicate positions (same fen + config): 0
+
+Rows where m is 0 (odd, worth a look): 0
+Stockfish accuracy: 0.9997
+Leela accuracy:     0.998
+
+category
+both_ok           21952
+lc0_only_wrong       41
+sf_only_wrong         4
+both_wrong            3
+Name: count, dtype: int64
+
+sf missing lines that were needed: 0
+lc0 missing lines that were needed: 0
+Saved scored.csv
