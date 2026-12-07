@@ -1,0 +1,256 @@
+
+--- started 2026-11-17T16:13:35.442526 ---
+n per setup: 2 (total 220)  seed: 1
+stockfish: Stockfish 19  limit=Limit(time=1.0)  options={'Threads': 1, 'Hash': 128, 'UCI_ShowWDL': True}
+lc0: Lc0 v0.32.0  limit=Limit(nodes=800)  options={'UCI_ShowWDL': True}  backend=blas
+lc0 network: t3-512x15x16h-distill2-swa-03477500.pb.gz
+multipv: 3  python-chess: 1.11.2
+engines run WITHOUT tablebases; tablebase used only for scoring
+
+--- resumed 2026-11-17T18:37:37.424205 ---
+n per setup: 20 (total 2200)  seed: 1
+stockfish: Stockfish 19  limit=Limit(time=1.0)  options={'Threads': 1, 'Hash': 128, 'UCI_ShowWDL': True}
+lc0: Lc0 v0.32.0  limit=Limit(nodes=800)  options={'UCI_ShowWDL': True}  backend=blas
+lc0 network: t3-512x15x16h-distill2-swa-03477500.pb.gz
+multipv: 3  python-chess: 1.11.2
+engines run WITHOUT tablebases; tablebase used only for scoring
+
+--- resumed 2026-11-17T23:37:16.138815 ---
+n per setup: 21 (total 2310)  seed: 1
+stockfish: Stockfish 19  limit=Limit(time=1.0)  options={'Threads': 1, 'Hash': 128, 'UCI_ShowWDL': True}
+lc0: Lc0 v0.32.0  limit=Limit(nodes=800)  options={'UCI_ShowWDL': True}  backend=blas
+lc0 network: t3-512x15x16h-distill2-swa-03477500.pb.gz
+multipv: 3  python-chess: 1.11.2
+engines run WITHOUT tablebases; tablebase used only for scoring
+
+--- resumed 2026-11-18T00:47:07.749339 ---
+n per setup: 25 (total 2750)  seed: 1
+stockfish: Stockfish 19  limit=Limit(time=1.0)  options={'Threads': 1, 'Hash': 128, 'UCI_ShowWDL': True}
+lc0: Lc0 v0.32.0  limit=Limit(nodes=800)  options={'UCI_ShowWDL': True}  backend=blas
+lc0 network: t3-512x15x16h-distill2-swa-03477500.pb.gz
+multipv: 3  python-chess: 1.11.2
+engines run WITHOUT tablebases; tablebase used only for scoring
+
+--- resumed 2026-11-18T02:00:53.791015 ---
+n per setup: 27 (total 2970)  seed: 1
+stockfish: Stockfish 19  limit=Limit(time=1.0)  options={'Threads': 1, 'Hash': 128, 'UCI_ShowWDL': True}
+lc0: Lc0 v0.32.0  limit=Limit(nodes=800)  options={'UCI_ShowWDL': True}  backend=blas
+lc0 network: t3-512x15x16h-distill2-swa-03477500.pb.gz
+multipv: 3  python-chess: 1.11.2
+engines run WITHOUT tablebases; tablebase used only for scoring
+
+--- resumed 2026-11-18T02:33:41.230339 ---
+n per setup: 28 (total 3080)  seed: 1
+stockfish: Stockfish 19  limit=Limit(time=1.0)  options={'Threads': 1, 'Hash': 128, 'UCI_ShowWDL': True}
+lc0: Lc0 v0.32.0  limit=Limit(nodes=800)  options={'UCI_ShowWDL': True}  backend=blas
+lc0 network: t3-512x15x16h-distill2-swa-03477500.pb.gz
+multipv: 3  python-chess: 1.11.2
+engines run WITHOUT tablebases; tablebase used only for scoring
+
+--- resumed 2026-11-18T02:50:48.270659 ---
+n per setup: 30 (total 3300)  seed: 1
+stockfish: Stockfish 19  limit=Limit(time=1.0)  options={'Threads': 1, 'Hash': 128, 'UCI_ShowWDL': True}
+lc0: Lc0 v0.32.0  limit=Limit(nodes=800)  options={'UCI_ShowWDL': True}  backend=blas
+lc0 network: t3-512x15x16h-distill2-swa-03477500.pb.gz
+multipv: 3  python-chess: 1.11.2
+engines run WITHOUT tablebases; tablebase used only for scoring
+
+--- resumed 2026-11-18T03:33:36.860230 ---
+n per setup: 50 (total 5500)  seed: 1
+stockfish: Stockfish 19  limit=Limit(time=1.0)  options={'Threads': 1, 'Hash': 128, 'UCI_ShowWDL': True}
+lc0: Lc0 v0.32.0  limit=Limit(nodes=800)  options={'UCI_ShowWDL': True}  backend=blas
+lc0 network: t3-512x15x16h-distill2-swa-03477500.pb.gz
+multipv: 3  python-chess: 1.11.2
+engines run WITHOUT tablebases; tablebase used only for scoring
+
+--- resumed 2026-11-18T09:36:20.633732 ---
+n per setup: 75 (total 8250)  seed: 1
+stockfish: Stockfish 19  limit=Limit(time=1.0)  options={'Threads': 1, 'Hash': 128, 'UCI_ShowWDL': True}
+lc0: Lc0 v0.32.0  limit=Limit(nodes=800)  options={'UCI_ShowWDL': True}  backend=blas
+lc0 network: t3-512x15x16h-distill2-swa-03477500.pb.gz
+multipv: 3  python-chess: 1.11.2
+engines run WITHOUT tablebases; tablebase used only for scoring
+
+--- resumed 2026-11-18T16:29:21.210272 ---
+n per setup: 84 (total 9240)  seed: 1
+stockfish: Stockfish 19  limit=Limit(time=1.0)  options={'Threads': 1, 'Hash': 128, 'UCI_ShowWDL': True}
+lc0: Lc0 v0.32.0  limit=Limit(nodes=800)  options={'UCI_ShowWDL': True}  backend=blas
+lc0 network: t3-512x15x16h-distill2-swa-03477500.pb.gz
+multipv: 3  python-chess: 1.11.2
+engines run WITHOUT tablebases; tablebase used only for scoring
+
+--- resumed 2026-11-18T19:34:16.639645 ---
+n per setup: 76 (total 8360)  seed: 1
+stockfish: Stockfish 19  limit=Limit(time=1.0)  options={'Threads': 1, 'Hash': 128, 'UCI_ShowWDL': True}
+lc0: Lc0 v0.32.0  limit=Limit(nodes=800)  options={'UCI_ShowWDL': True}  backend=blas
+lc0 network: t3-512x15x16h-distill2-swa-03477500.pb.gz
+multipv: 3  python-chess: 1.11.2
+engines run WITHOUT tablebases; tablebase used only for scoring
+
+--- resumed 2026-11-18T20:54:56.416577 ---
+n per setup: 80 (total 8800)  seed: 1
+stockfish: Stockfish 19  limit=Limit(time=1.0)  options={'Threads': 1, 'Hash': 128, 'UCI_ShowWDL': True}
+lc0: Lc0 v0.32.0  limit=Limit(nodes=800)  options={'UCI_ShowWDL': True}  backend=blas
+lc0 network: t3-512x15x16h-distill2-swa-03477500.pb.gz
+multipv: 3  python-chess: 1.11.2
+engines run WITHOUT tablebases; tablebase used only for scoring
+
+--- resumed 2026-11-18T22:17:10.856452 ---
+n per setup: 90 (total 9900)  seed: 1
+stockfish: Stockfish 19  limit=Limit(time=1.0)  options={'Threads': 1, 'Hash': 128, 'UCI_ShowWDL': True}
+lc0: Lc0 v0.32.0  limit=Limit(nodes=800)  options={'UCI_ShowWDL': True}  backend=blas
+lc0 network: t3-512x15x16h-distill2-swa-03477500.pb.gz
+multipv: 3  python-chess: 1.11.2
+engines run WITHOUT tablebases; tablebase used only for scoring
+
+--- resumed 2026-11-19T01:44:37.656835 ---
+n per setup: 93 (total 10230)  seed: 1
+stockfish: Stockfish 19  limit=Limit(time=1.0)  options={'Threads': 1, 'Hash': 128, 'UCI_ShowWDL': True}
+lc0: Lc0 v0.32.0  limit=Limit(nodes=800)  options={'UCI_ShowWDL': True}  backend=blas
+lc0 network: t3-512x15x16h-distill2-swa-03477500.pb.gz
+multipv: 3  python-chess: 1.11.2
+engines run WITHOUT tablebases; tablebase used only for scoring
+
+--- resumed 2026-11-19T02:36:39.546577 ---
+n per setup: 95 (total 10450)  seed: 1
+stockfish: Stockfish 19  limit=Limit(time=1.0)  options={'Threads': 1, 'Hash': 128, 'UCI_ShowWDL': True}
+lc0: Lc0 v0.32.0  limit=Limit(nodes=800)  options={'UCI_ShowWDL': True}  backend=blas
+lc0 network: t3-512x15x16h-distill2-swa-03477500.pb.gz
+multipv: 3  python-chess: 1.11.2
+engines run WITHOUT tablebases; tablebase used only for scoring
+
+--- resumed 2026-11-19T03:18:40.608296 ---
+n per setup: 115 (total 12650)  seed: 1
+stockfish: Stockfish 19  limit=Limit(time=1.0)  options={'Threads': 1, 'Hash': 128, 'UCI_ShowWDL': True}
+lc0: Lc0 v0.32.0  limit=Limit(nodes=800)  options={'UCI_ShowWDL': True}  backend=blas
+lc0 network: t3-512x15x16h-distill2-swa-03477500.pb.gz
+multipv: 3  python-chess: 1.11.2
+engines run WITHOUT tablebases; tablebase used only for scoring
+
+--- resumed 2026-11-19T09:13:31.429779 ---
+n per setup: 119 (total 13090)  seed: 1
+stockfish: Stockfish 19  limit=Limit(time=1.0)  options={'Threads': 1, 'Hash': 128, 'UCI_ShowWDL': True}
+lc0: Lc0 v0.32.0  limit=Limit(nodes=800)  options={'UCI_ShowWDL': True}  backend=blas
+lc0 network: t3-512x15x16h-distill2-swa-03477500.pb.gz
+multipv: 3  python-chess: 1.11.2
+engines run WITHOUT tablebases; tablebase used only for scoring
+
+--- resumed 2026-11-19T10:27:16.155943 ---
+n per setup: 119 (total 13090)  seed: 1
+stockfish: Stockfish 19  limit=Limit(time=1.0)  options={'Threads': 1, 'Hash': 128, 'UCI_ShowWDL': True}
+lc0: Lc0 v0.32.0  limit=Limit(nodes=800)  options={'UCI_ShowWDL': True}  backend=blas
+lc0 network: t3-512x15x16h-distill2-swa-03477500.pb.gz
+multipv: 3  python-chess: 1.11.2
+engines run WITHOUT tablebases; tablebase used only for scoring
+
+--- resumed 2026-11-19T10:48:41.645645 ---
+n per setup: 123 (total 13530)  seed: 1
+stockfish: Stockfish 19  limit=Limit(time=1.0)  options={'Threads': 1, 'Hash': 128, 'UCI_ShowWDL': True}
+lc0: Lc0 v0.32.0  limit=Limit(nodes=800)  options={'UCI_ShowWDL': True}  backend=blas
+lc0 network: t3-512x15x16h-distill2-swa-03477500.pb.gz
+multipv: 3  python-chess: 1.11.2
+engines run WITHOUT tablebases; tablebase used only for scoring
+
+--- resumed 2026-11-19T11:28:44.271950 ---
+n per setup: 123 (total 13530)  seed: 1
+stockfish: Stockfish 19  limit=Limit(time=1.0)  options={'Threads': 1, 'Hash': 128, 'UCI_ShowWDL': True}
+lc0: Lc0 v0.32.0  limit=Limit(nodes=800)  options={'UCI_ShowWDL': True}  backend=blas
+lc0 network: t3-512x15x16h-distill2-swa-03477500.pb.gz
+multipv: 3  python-chess: 1.11.2
+engines run WITHOUT tablebases; tablebase used only for scoring
+
+--- resumed 2026-11-19T13:25:16.432213 ---
+n per setup: 128 (total 14080)  seed: 1
+stockfish: Stockfish 19  limit=Limit(time=1.0)  options={'Threads': 1, 'Hash': 128, 'UCI_ShowWDL': True}
+lc0: Lc0 v0.32.0  limit=Limit(nodes=800)  options={'UCI_ShowWDL': True}  backend=blas
+lc0 network: t3-512x15x16h-distill2-swa-03477500.pb.gz
+multipv: 3  python-chess: 1.11.2
+engines run WITHOUT tablebases; tablebase used only for scoring
+
+--- resumed 2026-11-19T14:47:22.741993 ---
+n per setup: 124 (total 13640)  seed: 1
+stockfish: Stockfish 19  limit=Limit(time=1.0)  options={'Threads': 1, 'Hash': 128, 'UCI_ShowWDL': True}
+lc0: Lc0 v0.32.0  limit=Limit(nodes=800)  options={'UCI_ShowWDL': True}  backend=blas
+lc0 network: t3-512x15x16h-distill2-swa-03477500.pb.gz
+multipv: 3  python-chess: 1.11.2
+engines run WITHOUT tablebases; tablebase used only for scoring
+
+--- resumed 2026-11-19T15:32:14.426700 ---
+n per setup: 127 (total 13970)  seed: 1
+stockfish: Stockfish 19  limit=Limit(time=1.0)  options={'Threads': 1, 'Hash': 128, 'UCI_ShowWDL': True}
+lc0: Lc0 v0.32.0  limit=Limit(nodes=800)  options={'UCI_ShowWDL': True}  backend=blas
+lc0 network: t3-512x15x16h-distill2-swa-03477500.pb.gz
+multipv: 3  python-chess: 1.11.2
+engines run WITHOUT tablebases; tablebase used only for scoring
+
+--- resumed 2026-11-19T16:40:14.049681 ---
+n per setup: 135 (total 14850)  seed: 1
+stockfish: Stockfish 19  limit=Limit(time=1.0)  options={'Threads': 1, 'Hash': 128, 'UCI_ShowWDL': True}
+lc0: Lc0 v0.32.0  limit=Limit(nodes=800)  options={'UCI_ShowWDL': True}  backend=blas
+lc0 network: t3-512x15x16h-distill2-swa-03477500.pb.gz
+multipv: 3  python-chess: 1.11.2
+engines run WITHOUT tablebases; tablebase used only for scoring
+
+--- resumed 2026-11-19T19:19:55.231308 ---
+n per setup: 140 (total 15400)  seed: 1
+stockfish: Stockfish 19  limit=Limit(time=1.0)  options={'Threads': 1, 'Hash': 128, 'UCI_ShowWDL': True}
+lc0: Lc0 v0.32.0  limit=Limit(nodes=800)  options={'UCI_ShowWDL': True}  backend=blas
+lc0 network: t3-512x15x16h-distill2-swa-03477500.pb.gz
+multipv: 3  python-chess: 1.11.2
+engines run WITHOUT tablebases; tablebase used only for scoring
+
+--- resumed 2026-11-19T19:58:42.390286 ---
+n per setup: 140 (total 15400)  seed: 1
+stockfish: Stockfish 19  limit=Limit(time=1.0)  options={'Threads': 1, 'Hash': 128, 'UCI_ShowWDL': True}
+lc0: Lc0 v0.32.0  limit=Limit(nodes=800)  options={'UCI_ShowWDL': True}  backend=blas
+lc0 network: t3-512x15x16h-distill2-swa-03477500.pb.gz
+multipv: 3  python-chess: 1.11.2
+engines run WITHOUT tablebases; tablebase used only for scoring
+
+--- resumed 2026-11-19T23:07:09.059363 ---
+n per setup: 150 (total 16500)  seed: 1
+stockfish: Stockfish 19  limit=Limit(time=1.0)  options={'Threads': 1, 'Hash': 128, 'UCI_ShowWDL': True}
+lc0: Lc0 v0.32.0  limit=Limit(nodes=800)  options={'UCI_ShowWDL': True}  backend=blas
+lc0 network: t3-512x15x16h-distill2-swa-03477500.pb.gz
+multipv: 3  python-chess: 1.11.2
+engines run WITHOUT tablebases; tablebase used only for scoring
+
+--- resumed 2026-11-20T02:51:28.503969 ---
+n per setup: 155 (total 17050)  seed: 1
+stockfish: Stockfish 19  limit=Limit(time=1.0)  options={'Threads': 1, 'Hash': 128, 'UCI_ShowWDL': True}
+lc0: Lc0 v0.32.0  limit=Limit(nodes=800)  options={'UCI_ShowWDL': True}  backend=blas
+lc0 network: t3-512x15x16h-distill2-swa-03477500.pb.gz
+multipv: 3  python-chess: 1.11.2
+engines run WITHOUT tablebases; tablebase used only for scoring
+
+--- resumed 2026-11-20T04:58:59.010184 ---
+n per setup: 180 (total 19800)  seed: 1
+stockfish: Stockfish 19  limit=Limit(time=1.0)  options={'Threads': 1, 'Hash': 128, 'UCI_ShowWDL': True}
+lc0: Lc0 v0.32.0  limit=Limit(nodes=800)  options={'UCI_ShowWDL': True}  backend=blas
+lc0 network: t3-512x15x16h-distill2-swa-03477500.pb.gz
+multipv: 3  python-chess: 1.11.2
+engines run WITHOUT tablebases; tablebase used only for scoring
+
+--- resumed 2026-11-20T12:31:02.146664 ---
+n per setup: 182 (total 20020)  seed: 1
+stockfish: Stockfish 19  limit=Limit(time=1.0)  options={'Threads': 1, 'Hash': 128, 'UCI_ShowWDL': True}
+lc0: Lc0 v0.32.0  limit=Limit(nodes=800)  options={'UCI_ShowWDL': True}  backend=blas
+lc0 network: t3-512x15x16h-distill2-swa-03477500.pb.gz
+multipv: 3  python-chess: 1.11.2
+engines run WITHOUT tablebases; tablebase used only for scoring
+
+--- resumed 2026-11-20T15:13:32.137912 ---
+n per setup: 185 (total 20350)  seed: 1
+stockfish: Stockfish 19  limit=Limit(time=1.0)  options={'Threads': 1, 'Hash': 128, 'UCI_ShowWDL': True}
+lc0: Lc0 v0.32.0  limit=Limit(nodes=800)  options={'UCI_ShowWDL': True}  backend=blas
+lc0 network: t3-512x15x16h-distill2-swa-03477500.pb.gz
+multipv: 3  python-chess: 1.11.2
+engines run WITHOUT tablebases; tablebase used only for scoring
+
+--- resumed 2026-11-20T17:40:14.084276 ---
+n per setup: 200 (total 22000)  seed: 1
+stockfish: Stockfish 19  limit=Limit(time=1.0)  options={'Threads': 1, 'Hash': 128, 'UCI_ShowWDL': True}
+lc0: Lc0 v0.32.0  limit=Limit(nodes=800)  options={'UCI_ShowWDL': True}  backend=blas
+lc0 network: t3-512x15x16h-distill2-swa-03477500.pb.gz
+multipv: 3  python-chess: 1.11.2
+engines run WITHOUT tablebases; tablebase used only for scoring
